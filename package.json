@@ -76,7 +76,7 @@
     "postcss-loader": "^4.3.0",
     "postcss-preset-env": "^7.8.3",
     "react-test-renderer": "^17.0.2",
-    "storybook": "^7.0.24"
+    "storybook": "^11.1.2"
   },
   "overrides": {
     "moment": "npm:dayjs@^1.11.10",
